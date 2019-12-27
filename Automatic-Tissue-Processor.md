@@ -1,1 +1,2 @@
 Yorco’s Automatic Tissue Processor is a technologically advanced tissue processor with built-in features for safe handling and reagent quality control. 
+Website : https://www.yorco.co.in/histopathology/tissue-processor.html
