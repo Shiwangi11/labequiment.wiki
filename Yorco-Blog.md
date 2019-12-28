@@ -1,0 +1,1 @@
+Automatic Tissue Processor is one of the highly efficient devices for the processing of tissues in order to diagnose the diseases. Website :- https://github.com/Shiwangi11/labequiment/wiki/Automatic-Tissue-Processor
