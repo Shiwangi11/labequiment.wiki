@@ -1,0 +1,2 @@
+Yorco company is offering you Blook bank products which will suit your laboratory and gives an effective solution.
+Get product overview click : [https://www.yorco.co.in/blood-bank.html](https://www.yorco.co.in/blood-bank.html)
